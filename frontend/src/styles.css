@@ -1,0 +1,162 @@
+:root {
+  font-family: 'Open Sans', Arial, sans-serif;
+  color: #333;
+  background: #ecf0f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-smooth: always;
+  --brand-blue: #3c8dbc;
+  --brand-blue-dark: #367fa9;
+  --text-muted: #7b858e;
+  --border: #e6e9ed;
+}
+
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: #ecf0f5; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.login-shell {
+  display: grid;
+  min-height: 100vh;
+  align-content: center;
+  justify-items: center;
+  padding: 36px 20px 20px;
+}
+
+.login-card {
+  width: min(100%, 390px);
+  padding: 30px 32px 24px;
+  background: #fff;
+  border-top: 3px solid var(--brand-blue);
+  border-radius: 3px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+}
+
+.login-logo { display: block; width: min(100%, 285px); height: auto; margin: 0 auto 25px; }
+.login-intro { margin: 0 0 22px; color: #666; text-align: center; font-size: 15px; }
+.login-form, .claim-form { display: grid; gap: 9px; }
+.login-form label, .claim-form label { margin-top: 4px; color: #555; font-size: 13px; font-weight: 600; }
+input, textarea {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 11px;
+  color: #444;
+  background: #fff;
+  border: 1px solid #d2d6de;
+  border-radius: 3px;
+  outline: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+textarea { min-height: 98px; resize: vertical; }
+input:focus, textarea:focus { border-color: var(--brand-blue); box-shadow: 0 0 0 2px rgb(60 141 188 / 13%); }
+input::placeholder, textarea::placeholder { color: #a4abb2; }
+
+.button {
+  min-height: 39px;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background .15s, border-color .15s, color .15s;
+}
+.button-primary { color: #fff; background: var(--brand-blue); }
+.button-primary:hover { background: var(--brand-blue-dark); }
+.login-form .button-primary { margin-top: 9px; }
+.button-outline { color: #4a5964; background: #fff; border-color: #cbd2d8; }
+.button-outline:hover { color: var(--brand-blue-dark); border-color: var(--brand-blue); }
+.login-caption, .login-copyright { color: #9aa2a9; text-align: center; font-size: 12px; }
+.login-caption { margin: 22px 0 0; }
+.login-copyright { margin: 18px 0 0; }
+
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar {
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px max(24px, calc((100vw - 1140px) / 2));
+  background: #fff;
+  border-bottom: 1px solid #dfe4e8;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 4%);
+}
+.brand { display: inline-flex; align-items: center; gap: 16px; color: inherit; text-decoration: none; }
+.brand img { width: 190px; height: auto; }
+.brand-divider { width: 1px; height: 32px; background: #d7dce0; }
+.brand-title { color: #4b5963; font-size: 15px; font-weight: 600; }
+.account-menu { display: flex; align-items: center; gap: 17px; }
+.account-copy { display: grid; gap: 2px; text-align: right; }
+.account-copy strong { font-size: 13px; font-weight: 600; }
+.account-copy span { color: var(--text-muted); font-size: 11px; text-transform: capitalize; }
+
+.dashboard { width: min(100% - 40px, 1140px); margin: 0 auto; padding: 38px 0 54px; flex: 1; }
+.page-heading, .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.page-heading { margin-bottom: 25px; }
+.eyebrow { margin: 0 0 5px; color: var(--brand-blue-dark); font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+h1, h2, h3, h4, p { margin-top: 0; }
+.page-heading h1 { margin-bottom: 5px; color: #333; font-size: clamp(24px, 3vw, 29px); font-weight: 600; }
+.page-description { margin-bottom: 0; color: #79838c; font-size: 14px; }
+.role-pill, .count-pill, .status-pill { display: inline-flex; align-items: center; border-radius: 3px; font-size: 12px; font-weight: 600; }
+.role-pill { padding: 7px 10px; color: #367fa9; background: #e5f2f8; text-transform: capitalize; }
+.claims-layout { display: grid; grid-template-columns: minmax(270px, .75fr) minmax(0, 1.65fr); align-items: start; gap: 22px; }
+.panel, .claim-list-section { padding: 22px; background: #fff; border: 1px solid #e1e5e9; border-radius: 3px; box-shadow: 0 1px 2px rgb(0 0 0 / 4%); }
+.section-heading { margin-bottom: 20px; }
+.section-heading h2 { margin: 0; color: #3b4852; font-size: 20px; font-weight: 600; }
+.claim-form .button { margin-top: 8px; }
+.count-pill { padding: 6px 9px; color: #65717a; background: #f2f4f6; }
+.claim-card { padding: 17px 0; border-top: 1px solid var(--border); }
+.claim-card:first-of-type { border-top: 0; padding-top: 0; }
+.claim-card:last-child { padding-bottom: 0; }
+.claim-card-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.claim-reference { color: var(--text-muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.claim-card h3 { margin: 4px 0 0; color: #34414a; font-size: 16px; font-weight: 600; }
+.status-pill { padding: 6px 9px; color: #3b6b89; background: #e8f3f8; text-transform: capitalize; white-space: nowrap; }
+.status-approved, .status-paid { color: #32744a; background: #e9f5ed; }
+.status-rejected { color: #a94442; background: #fbecec; }
+.status-under_review { color: #8a6d3b; background: #fcf5e7; }
+.claim-description { margin: 13px 0; color: #59646c; font-size: 14px; line-height: 1.6; white-space: pre-wrap; }
+.claim-details { display: flex; flex-wrap: wrap; gap: 26px; }
+.claim-details div { display: grid; gap: 3px; }
+.claim-details span { color: var(--text-muted); font-size: 11px; text-transform: uppercase; }
+.claim-details strong { color: #46525b; font-size: 13px; font-weight: 600; }
+.history { margin-top: 16px; padding-top: 13px; border-top: 1px solid #edf0f2; }
+.history h4 { margin: 0 0 10px; color: #59646c; font-size: 12px; font-weight: 600; }
+.history-list { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0; padding: 0; list-style: none; }
+.history-list li { display: flex; align-items: flex-start; gap: 7px; color: #515c65; font-size: 12px; }
+.history-list li > span:last-child { display: grid; gap: 2px; }
+.history-list small { color: var(--text-muted); font-size: 11px; }
+.history-dot { width: 8px; height: 8px; margin-top: 4px; border: 2px solid #83bad7; border-radius: 50%; }
+.claim-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+.empty-state { display: grid; justify-items: center; padding: 38px 15px 28px; color: #66717a; text-align: center; }
+.empty-icon { display: grid; width: 34px; height: 34px; place-items: center; margin-bottom: 11px; color: var(--brand-blue); background: #e8f3f8; border-radius: 50%; font-weight: 700; }
+.empty-state strong { color: #4b5861; font-size: 14px; }
+.empty-state p { margin: 5px 0 0; color: #929ba2; font-size: 12px; }
+.error { margin: 0; color: #a94442; font-size: 13px; }
+.alert-error { grid-column: 1 / -1; padding: 11px 13px; background: #fbecec; border: 1px solid #f1d0d0; border-radius: 3px; }
+.site-footer { padding: 18px 20px; color: #929ba2; border-top: 1px solid #dfe4e8; text-align: center; font-size: 12px; }
+
+@media (max-width: 760px) {
+  .topbar { padding-right: 20px; padding-left: 20px; }
+  .brand { gap: 10px; }
+  .brand img { width: 150px; }
+  .brand-title { display: none; }
+  .claims-layout { grid-template-columns: 1fr; }
+  .dashboard { padding-top: 28px; }
+}
+
+@media (max-width: 480px) {
+  .topbar { min-height: 60px; padding-right: 14px; padding-left: 14px; }
+  .brand img { width: 128px; }
+  .brand-divider { height: 25px; }
+  .account-menu { gap: 9px; }
+  .account-copy strong { max-width: 95px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .account-menu .button { min-height: 34px; padding: 6px 9px; font-size: 12px; }
+  .dashboard { width: calc(100% - 28px); padding-top: 24px; }
+  .page-heading { align-items: flex-start; }
+  .role-pill { margin-top: 6px; font-size: 10px; }
+  .panel, .claim-list-section { padding: 17px; }
+  .claim-card-heading { gap: 7px; }
+  .status-pill { padding: 5px 7px; font-size: 10px; }
+}

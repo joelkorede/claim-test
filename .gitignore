@@ -1,0 +1,4 @@
+node_modules/
+claims-api/database/*.sqlite
+claims-api/bootstrap/cache/*.php
+claims-api/storage/framework/views/*.php
